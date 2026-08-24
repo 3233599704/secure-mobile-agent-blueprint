@@ -1,0 +1,11 @@
+{
+  "name": "secure-mobile-agent-blueprint",
+  "version": "0.1.0",
+  "private": false,
+  "type": "module",
+  "description": "Reference architecture for a safety-gated mobile personal agent.",
+  "scripts": {
+    "check": "node --check src/intent-router.js && node --check src/project-registry.example.js"
+  },
+  "license": "MIT"
+}
